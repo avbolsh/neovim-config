@@ -19,7 +19,7 @@ return {
     config = function()
       require("nvim-tree").setup({
         view = { width = 35 },
-        actions = { open_file = { quit_on_open = false } },
+        actions = { open_file = { quit_on_open = true} },
       })
     end,
   },

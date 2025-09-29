@@ -21,3 +21,4 @@ require("config.keymaps")
 
 -- Загрузка плагинов
 require("lazy").setup("plugins")
+
